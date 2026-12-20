@@ -114,19 +114,19 @@ Add your chart or dashboard images to an `images/` folder in the repository.
 
 ### Food Orders Overview
 
-![Food orders overview](images/img1.webp)
+![Food orders overview](image/img1.webp)
 
 ### Monthly Order Trends
 
-![Monthly order trends](images/img2.webp)
+![Monthly order trends](image/img2.webp)
 
 ### Popular Food Items
 
-![Popular food items](images/img3.webp)
+![Popular food items](image/img3.webp)
 
 ### Revenue by Food Category
 
-![Revenue by category](images/img4.webp)
+![Revenue by category](image/img4.webp)
 
 ### Results Summary
 
